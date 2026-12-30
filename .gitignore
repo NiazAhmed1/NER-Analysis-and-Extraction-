@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+build/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+.vercel/
+
+# Secrets and local settings
+.env
+.env.*
+!.env.example
+
+# Model caches, logs, local data
+.cache/
+*.log
+uploads/
+results.json
+results.csv
+
+# OS and editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.zip

@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-multipart
+gliner>=0.2.27
+python-doctr
+pymupdf
+pillow
+numpy
